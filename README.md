@@ -1,0 +1,1 @@
+# python-program-to-find-average-10numbers-using-while-loop
